@@ -1,18 +1,3 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: mcabber
-  binnames:
-    - mcabber
-  visiblename: mcabber
-  version: 1.1.2
-  origversion: 1.1.2-2.1
-  status: newest
-  maintainers:
-    - pkg-xmpp-devel@lists.alioth.debian.org
-    - debacle@debian.org
-    - rhalina@old-forest.org
-  categories:
-    - net
 - repo: slackware_15_0
   subrepo: slackware
   binname: mcabber
@@ -58,20 +43,6 @@
   status: newest
   maintainers:
     - volkerdi@slackware.com
-- repo: slitaz_i486
-  srcname: mcabber
-  binname: mcabber
-  visiblename: mcabber
-  version: 1.1.2
-  origversion: null
-  status: newest
-  summary: Jabber console client.
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - GPL2
-  categories:
-    - network
 - repo: alpine_3_18
   subrepo: community
   srcname: mcabber
@@ -333,6 +304,45 @@
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_24
+  subrepo: community
+  srcname: mcabber
+  binname: mcabber-doc
+  visiblename: mcabber-doc
+  version: 1.1.2
+  origversion: 1.1.2-r6
+  status: newest
+  summary: Small Jabber console client (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mcabber
+  binname: mcabber
+  visiblename: mcabber
+  version: 1.1.2
+  origversion: 1.1.2-r6
+  status: newest
+  summary: Small Jabber console client
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: mcabber
+  binname: mcabber-dev
+  visiblename: mcabber-dev
+  version: 1.1.2
+  origversion: 1.1.2-r6
+  status: newest
+  summary: Small Jabber console client (development files)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
   subrepo: community
   srcname: mcabber
   binname: mcabber-doc
@@ -504,6 +514,21 @@
   visiblename: mcabber
   version: 1.1.2
   origversion: 1.1.2-1
+  status: newest
+  maintainers:
+    - pkg-xmpp-devel@lists.alioth.debian.org
+    - debacle@debian.org
+    - rhalina@old-forest.org
+  categories:
+    - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: mcabber
+  binnames:
+    - mcabber
+  visiblename: mcabber
+  version: 1.1.2
+  origversion: 1.1.2-2.1
   status: newest
   maintainers:
     - pkg-xmpp-devel@lists.alioth.debian.org
@@ -870,7 +895,7 @@
     - mcabber-devel
   visiblename: mcabber
   version: 1.1.2
-  origversion: 1.1.2-3.5
+  origversion: 1.1.2-3.6
   status: newest
   summary: Modular XMPP client on ncurses
   licenses:
@@ -909,7 +934,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: mcabber
   binnames:
     - mcabber
@@ -924,7 +949,7 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: mcabber
   binnames:
     - mcabber
@@ -1112,6 +1137,20 @@
     - GPLv2+
   categories:
     - Networking/Instant messaging
+- repo: slitaz_i486
+  srcname: mcabber
+  binname: mcabber
+  visiblename: mcabber
+  version: 1.1.2
+  origversion: null
+  status: newest
+  summary: Jabber console client.
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - GPL2
+  categories:
+    - network
 - repo: slitaz_i486
   srcname: mcabber
   binname: mcabber-help
